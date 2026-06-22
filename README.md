@@ -1,0 +1,1 @@
+Your ultimate AI-powered travel assistant that creates personalized itineraries in seconds. By analyzing your unique interests, budget, and travel style, it crafts the perfect day-by-day schedule so you can skip the stress of planning and focus on the journey.
